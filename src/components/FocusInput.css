@@ -1,0 +1,38 @@
+.container {
+  width: 300px;
+  margin: 200px ;
+  padding: 20px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.input-box {
+  width: 80%;
+  padding: 10px;
+  margin: 15px 0;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+}
+
+.input-box:focus {
+  border-color: #4caf50;
+  border: 2px solid #fbf6f6;
+  outline: none;
+}
+
+.focus-btn {
+  padding: 10px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+.focus-btn:hover {
+  background-color: #43a047;
+}
